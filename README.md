@@ -1,21 +1,24 @@
 # Matarbari Channel - Applied Mathematics Portfolio
 **Mamunur Rashid | 7-Day Python Portfolio for Turing**
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mamunur-rashid-matarbari/Turing_Portfolio_Mamun/blob/main/day7_final.py)
+
+> Click the button above to run my Final Project in Google Colab - no install needed!
+
 ## What I Built
 Real dredging problems from Matarbari, solved with Python (NumPy, SciPy, Matplotlib).
 
-| Day | Topic | Result |
-| --- | --- | --- |
-| 1 | Plotting & Intersection | Curves intersection |
-| 2 | Integration | Dredging Volume = 536.78 m3 |
-| 3 | Newton-Raphson | Root = 2.09455, f(root) ~ 1e-16 |
-| 4 | ODE - Euler vs RK4 | RK4 70,000x more accurate |
-| 5 | Least Squares | Fit: d = 2.144 + 0.498x |
-| 6 | Optimization | Optimum depth = 5.38m, Cost = 8.81 |
-| 7 | Final Project | Combined Matarbari Report |
+| Day | Topic | Result | Run in Colab |
+| --- | --- | --- | --- |
+| 1 | Plotting & Intersection | Curves intersection | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mamunur-rashid-matarbari/Turing_Portfolio_Mamun/blob/main/day1.py) |
+| 2 | Integration | Dredging Volume = 536.78 m3 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mamunur-rashid-matarbari/Turing_Portfolio_Mamun/blob/main/day2.py) |
+| 3 | Newton-Raphson | Root = 2.09455, f(root) ~ 1e-16 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mamunur-rashid-matarbari/Turing_Portfolio_Mamun/blob/main/day3.py) |
+| 4 | ODE - Euler vs RK4 | RK4 70,000x more accurate | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mamunur-rashid-matarbari/Turing_Portfolio_Mamun/blob/main/day4.py) |
+| 5 | Least Squares | Fit: d = 2.144 + 0.498x | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mamunur-rashid-matarbari/Turing_Portfolio_Mamun/blob/main/day5.py) |
+| 6 | Optimization | Optimum depth = 5.38m, Cost = 8.81 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mamunur-rashid-matarbari/Turing_Portfolio_Mamun/blob/main/day6.py) |
+| 7 | Final Project | Combined Matarbari Report | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mamunur-rashid-matarbari/Turing_Portfolio_Mamun/blob/main/day7_final.py) |
 
 ## How to Run
-python day7_final.py
+**Option 1 - In browser (easiest):** Click any "Open in Colab" button above, then click Run All.
 
-## Tools
-Python, NumPy, SciPy, Matplotlib on Acer Aspire One
+**Option 2 - On your computer:**

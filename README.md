@@ -1,7 +1,7 @@
 # Matarbari Channel - Applied Mathematics Portfolio
 **Mamunur Rashid | 7-Day Python Portfolio for Turing**
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mamunur-rashid-matarbari/Turing_Portfolio_Mamun/blob/main/day7_final.py)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mamunur-rashid-matarbari/Turing_Portfolio_Mamun/blob/main/day7_final.ipynb)
 
 > Click the button above to run my Final Project in Google Colab - no install needed!
 
